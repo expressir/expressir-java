@@ -4,9 +4,18 @@
 //image:https://github.com/expressir/expressir/workflows/macos/badge.svg[macos]
 //image:https://github.com/expressir/expressir/workflows/windows/badge.svg[windows]
 
+== Status
+
+*Retired (2026-12-29).* This repository is kept for reference only and receives
+no further work. The maintained Expressir implementation is the Rust core
+https://github.com/expressir/expressir-rs[expressir-rs] (with the Ruby, Python
+and TypeScript bindings); full EXPRESS support — parsing, remarks, validation,
+formatting (canonical form) and SHTOLO longform generation — lives there.
+Java access would only be revisited if parsanol PARG is made available in Java.
+
 == Purpose
 
-This is the Expressir parser in Java, generated from
+This is the 2020 Expressir parser skeleton in Java, generated from
 https://github.com/expressir/expressir-grammar/[express-grammar v1.0].
 
 This has been tested to work with all ISO 10303 SMRL EXPRESS files
