@@ -1,13 +1,13 @@
 = Expressir in Java
 
-//image:https://github.com/lutaml/expressir/workflows/ubuntu/badge.svg[ubuntu]
-//image:https://github.com/lutaml/expressir/workflows/macos/badge.svg[macos]
-//image:https://github.com/lutaml/expressir/workflows/windows/badge.svg[windows]
+//image:https://github.com/expressir/expressir/workflows/ubuntu/badge.svg[ubuntu]
+//image:https://github.com/expressir/expressir/workflows/macos/badge.svg[macos]
+//image:https://github.com/expressir/expressir/workflows/windows/badge.svg[windows]
 
 == Purpose
 
 This is the Expressir parser in Java, generated from
-https://github.com/lutaml/express-grammar/[express-grammar v1.0].
+https://github.com/expressir/expressir-grammar/[express-grammar v1.0].
 
 This has been tested to work with all ISO 10303 SMRL EXPRESS files
 that are valid.
@@ -23,7 +23,7 @@ copyright covering the contribution to use the contribution by all means.
 
 Here are a few technical guidelines to follow:
 
-* Open an https://github.com/lutaml/expressir/issues[issues] to discuss a new
+* Open an https://github.com/expressir/expressir/issues[issues] to discuss a new
   feature.
 * Write tests to support your new feature.
 * Make sure the entire test suite passes locally and on CI.
